@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(java -version)",
+      "Read(//c//**)",
+      "Read(//c/Users/lai15/AppData/Local/Android/**)",
+      "Bash(ANDROID_HOME=\"C:\\\\Users\\\\lai15\\\\AppData\\\\Local\\\\Android\\\\Sdk\" ./gradlew.bat assembleDebug)",
+      "Bash(npx tsc *)",
+      "Bash(npx vite *)",
+      "Bash(export ANDROID_HOME=\"C:/Users/lai15/AppData/Local/Android/Sdk\")",
+      "Bash(export ANDROID_SDK_ROOT=\"C:/Users/lai15/AppData/Local/Android/Sdk\")",
+      "Bash(cmd.exe //c \"gradlew.bat assembleDebug\")",
+      "Bash(./gradlew.bat assembleDebug)"
+    ]
+  }
+}

@@ -1,0 +1,4 @@
+{"sessionId":"b33c3f","hypothesisId":"verify","location":"ChatModelsTest","message":"trimHistoryForApi_filtersLoading","data":{"passed":true,"size":1},"timestamp":1783126695582}
+{"sessionId":"b33c3f","hypothesisId":"verify","location":"ChatModelsTest","message":"buildApiMessages_imageStrip","data":{"passed":true,"apiCount":3},"timestamp":1783126695607}
+{"sessionId":"b33c3f","hypothesisId":"verify","location":"ChatModelsTest","message":"buildApiMessages_truncates","data":{"passed":true,"apiCount":12},"timestamp":1783126695615}
+{"sessionId":"b33c3f","hypothesisId":"verify","location":"ChatModelsTest","message":"trimHistoryForApi_keepsLast12","data":{"passed":true,"size":12},"timestamp":1783126695617}

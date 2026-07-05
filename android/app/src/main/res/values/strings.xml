@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">DeepSeek 氪金版</string>
+    <string name="widget_name">氪金版 余额</string>
+    <string name="widget_description">在桌面显示 DeepSeek API 账户余额，点击打开应用</string>
+    <string name="notification_channel_name">余额预警</string>
+    <string name="notification_channel_desc">余额低于阈值时提醒充值</string>
+    <string name="chat_input_hint">输入问题</string>
+    <string name="notification_low_balance_title">DeepSeek 氪金版 余额不足</string>
+</resources>
